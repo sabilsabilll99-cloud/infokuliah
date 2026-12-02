@@ -61,12 +61,11 @@ app.get('/', (c) => {
         <h1 class="text-2xl font-bold tracking-tight">🎓 InfoKuliah</h1>
         <p class="text-indigo-100 text-sm">Papan Agenda, Pengumuman & Checklist Tugas Perkuliahan</p>
       </div>
-      <span id="counter" class="bg-indigo-500 px-3 py-1 rounded-full text-xs font-semibold">0 Tugas</span>
+      <span id="counter" class="bg-indigo-500 px-3 py-1 rounded-full text-xs font-semibold">0 Agenda</span>
     </div>
   </header>
 
   <main class="max-w-4xl mx-auto px-4 py-6 space-y-6">
-    <!-- Form Tambah Tugas -->
     <section class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
       <h2 class="font-semibold text-slate-700 mb-3">+ Tambah Info / Tugas Baru</h2>
       <form id="formTugas" class="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -87,14 +86,12 @@ app.get('/', (c) => {
       </form>
     </section>
 
-    <!-- Filter Pencarian -->
     <div class="flex flex-col sm:flex-row gap-2 justify-between items-center">
       <input id="cari" type="text" placeholder="Cari mata kuliah atau judul tugas..."
         class="w-full sm:w-72 bg-white border border-slate-300 rounded-lg px-3 py-2 text-sm" />
       <p class="text-xs text-slate-500">Klik tombol centang untuk menandai tugas selesai</p>
     </div>
 
-    <!-- Grid Kartu Tugas -->
     <section id="daftarKartu" class="grid grid-cols-1 md:grid-cols-2 gap-4"></section>
   </main>
 
